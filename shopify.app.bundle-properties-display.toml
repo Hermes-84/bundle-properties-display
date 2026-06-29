@@ -1,0 +1,16 @@
+client_id = "1e601159d75bff0e8196adae28b70082"
+name = "bundle-properties-display"
+application_url = "https://shopify.dev/apps/default-app-home"
+embedded = true
+
+[webhooks]
+api_version = "2026-07"
+
+[access_scopes]
+scopes = "customer_read_orders"
+
+[auth]
+redirect_urls = [ "https://shopify.dev/apps/default-app-home/api/auth" ]
+
+[build]
+automatically_update_urls_on_dev = true

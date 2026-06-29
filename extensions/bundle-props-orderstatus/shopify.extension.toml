@@ -1,0 +1,14 @@
+api_version = "2026-04"
+
+[[extensions]]
+name = "bundle-props-orderstatus"
+handle = "bundle-props-orderstatus"
+type = "ui_extension"
+uid = "fb103aad-7757-9b2e-3b42-26e159cc39f3a04cdb36"
+
+[[extensions.targeting]]
+module = "./src/Checkout.jsx"
+target = "customer-account.order-status.block.render"
+
+[extensions.capabilities]
+api_access = true
