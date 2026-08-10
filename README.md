@@ -2,7 +2,7 @@ xx# Shopify App Template - Extension Only
 
 This is a template for building a [Shopify app](https://shopify.dev/docs/apps/getting-started) using [Preact](https://preactjs.com/) and [Vite](https://vite.dev/). It uses Shopify's [Direct API access](https://shopify.dev/docs/api/app-home#direct-api-access) and [App Bridge](https://shopify.dev/docs/api/app-bridge) to make authenticated calls to the Shopify Admin API directly from the browser — no server required.
 
-Rather than cloning this repo, follow the [Quick Start steps](#quick-start) below.
+Rather than cloning this repo, follow the [Quick Start steps](#quick-start) below..
 
 ## Quick start
 
